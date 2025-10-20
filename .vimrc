@@ -17,7 +17,7 @@ set ssop-=options ssop+=localoptions
 " what is this for lol
 inoremap <expr> <Tab>   pumvisible() ? "\<C-n>" : "\<Tab>"
 inoremap <expr> <S-Tab> pumvisible() ? "\<C-p>" : "\<S-Tab>"
-inoremap <expr> <cr>    pumvisible() ? asyncomplete#close_popup() : "\<Esc>"
+inoremap <expr> <C-c> pumvisible() ? asyncomplete#close_popup() : "\<Esc>"
 " apparently for moving between files or something idk
 "nnoremap <key> :ls<CR>:b<Space>
 
